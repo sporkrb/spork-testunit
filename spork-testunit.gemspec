@@ -16,11 +16,11 @@ Gem::Specification.new do |s|
   ]
   s.files = [
     "bin/testdrb",
-     "lib/spork/test_framework/test_unit.rb"
+    "spork/test_framework/test_unit.rb"
   ]
   s.homepage = %q{http://github.com/timcharper/spork-testunit}
   s.rdoc_options = ["--charset=UTF-8"]
-  s.require_paths = ["lib"]
+  s.require_paths = ["spork"]
   s.rubyforge_project = %q{spork-testunit}
   s.rubygems_version = %q{1.3.4}
   s.summary = %q{spork-testunit}
